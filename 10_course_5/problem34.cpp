@@ -16,7 +16,6 @@
 //     return randNum;
 // }
 
-
 // int ReadPositiveNumber(string Message)
 // {
 //     int Number = 0;  // Variable to store the user's input.
@@ -25,7 +24,7 @@
 //         cout << Message << endl; // Display the prompt message.
 //         cin >> Number;           // Read the number entered by the user.
 //     } while (Number <= 0);       // Continue prompting if the number is not positive.
-    
+
 //     return Number;  // Return the validated positive number.
 // }
 
@@ -33,26 +32,23 @@
 // {
 //     cout << "\nEnter number of elements:\n";
 //     cin >> arrLength;  // Read the total number of elements the user wishes to input.
-  
-    
+
 //     for (int i = 0; i < arrLength; i++)
 //     {
-       
-//         arr[i]= RandomNumber(0,100);                          
+
+//         arr[i]= RandomNumber(0,100);
 //     }
 //     cout << endl;
 // }
-
 
 // void PrintArray(int arr[100], int arrLength)
 // {
 //     // Loop through the array and print each element followed by a space.
 //     for (int i = 0; i < arrLength; i++)
 //         cout << arr[i] << " ";
-    
+
 //     cout << "\n";  // Print a newline after all elements are printed.
 // }
-
 
 // void foundElement(int element, int arr[100], int arrLength){
 //     for(int i = 0 ; i< arrLength ; i++){
@@ -66,13 +62,10 @@
 
 // }
 
-
-
 // int main() {
 //     srand((unsigned)time(NULL));
 //     int arr[100];      // Declare an array to hold up to 100 integers.
 //     int arrLength;     // Variable to store the number of elements in the array.
-   
 
 //     ReadArray(arr, arrLength);
 
@@ -81,24 +74,12 @@
 
 //     foundElement(ReadPositiveNumber("The Number you are looking for : "), arr, arrLength);
 
-   
+//     return 0;
 
+// }
 
-//     return 0; 
-
-// }    
-
-
-
-
-
-
-
-
-
-
-#include <iostream>   // Include iostream for input/output operations.
-using namespace std;  // Use the standard namespace to avoid prefixing std:: to standard functions.
+#include <iostream>  // Include iostream for input/output operations.
+using namespace std; // Use the standard namespace to avoid prefixing std:: to standard functions.
 
 // Function: RandomNumber
 // Purpose: Generates a random integer within the inclusive range [From, To].
@@ -124,8 +105,8 @@ int RandomNumber(int From, int To)
 void FillArrayWithRandomNumbers(int arr[100], int &arrLength)
 {
     cout << "\nEnter number of elements:\n";
-    cin >> arrLength;  // Read the number of elements from the user.
-    
+    cin >> arrLength; // Read the number of elements from the user.
+
     // Loop through the array from index 0 to arrLength - 1
     // and assign each element a random number between 1 and 100.
     for (int i = 0; i < arrLength; i++)
@@ -142,7 +123,7 @@ void PrintArray(int arr[100], int arrLength)
     // Loop through each element of the array and print it.
     for (int i = 0; i < arrLength; i++)
         cout << arr[i] << " ";
-    cout << "\n";  // Print a newline after printing all elements.
+    cout << "\n"; // Print a newline after printing all elements.
 }
 
 // Function: FindNumberPositionInArray
@@ -162,7 +143,7 @@ short FindNumberPositionInArray(int Number, int arr[100], int arrLength)
         if (arr[i] == Number)
             return i; // Return the index immediately when the number is found.
     }
-    
+
     // If the loop completes without finding the number, return -1.
     return -1;
 }
@@ -185,8 +166,8 @@ int main()
     // This ensures that a different sequence of random numbers is generated each run.
     srand((unsigned)time(NULL));
 
-    int arr[100];   // Declare an array to hold up to 100 integers.
-    int arrLength;  // Variable to store the number of elements in the array.
+    int arr[100];  // Declare an array to hold up to 100 integers.
+    int arrLength; // Variable to store the number of elements in the array.
 
     // Fill the array with random numbers.
     FillArrayWithRandomNumbers(arr, arrLength);
@@ -211,7 +192,5 @@ int main()
         cout << "The number found its order  : " << NumberPosition + 1 << endl;
     }
 
-    return 0;  // Return 0 to indicate successful execution.
+    return 0; // Return 0 to indicate successful execution.
 }
-
-

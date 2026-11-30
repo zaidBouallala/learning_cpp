@@ -16,7 +16,6 @@
 //     return randNum;
 // }
 
-
 // int ReadPositiveNumber(string Message)
 // {
 //     int Number = 0;  // Variable to store the user's input.
@@ -25,7 +24,7 @@
 //         cout << Message << endl; // Display the prompt message.
 //         cin >> Number;           // Read the number entered by the user.
 //     } while (Number <= 0);       // Continue prompting if the number is not positive.
-    
+
 //     return Number;  // Return the validated positive number.
 // }
 
@@ -33,11 +32,11 @@
 // {
 //     cout << "\nEnter number of elements:\n";
 //     cin >> arrLength;  // Read the total number of elements the user wishes to input.
-    
+
 //     for (int i = 0; i < arrLength; i++)
 //     {
-       
-//         arr[i]= RandomNumber(0,100);                          
+
+//         arr[i]= RandomNumber(0,100);
 //     }
 //     cout << endl;
 // }
@@ -50,13 +49,12 @@
 //     arr[arrLength - 1] = Number;
 // }
 
-
 // void PrintArray(int arr[100], int arrLength)
 // {
 //     // Loop through the array and print each element followed by a space.
 //     for (int i = 0; i < arrLength; i++)
 //         cout << arr[i] << " ";
-    
+
 //     cout << "\n";  // Print a newline after all elements are printed.
 // }
 
@@ -65,9 +63,7 @@
 //     for(int i = 0 ; i< arrLength ; i++){
 //         AddArrayElement(arr[i], copyArr, length);
 //     }
-// } 
-
-
+// }
 
 // int main() {
 //     srand((unsigned)time(NULL));
@@ -84,13 +80,12 @@
 //     cout << "\nCopied array: ";
 //     PrintArray(copyArr, arrLength);
 
-//     return 0; 
+//     return 0;
 
-// }    
+// }
 
-
-#include <iostream>   // Include iostream for input/output operations.
-using namespace std;  // Use the standard namespace to simplify standard function calls.
+#include <iostream>  // Include iostream for input/output operations.
+using namespace std; // Use the standard namespace to simplify standard function calls.
 
 // Function: RandomNumber
 // Purpose: Generates a random integer within the inclusive range [From, To].
@@ -103,7 +98,7 @@ int RandomNumber(int From, int To)
     // rand() % (To - From + 1) gives a value between 0 and (To - From),
     // adding From shifts it into the range [From, To].
     int randNum = rand() % (To - From + 1) + From;
-    return randNum;  // Return the generated random number.
+    return randNum; // Return the generated random number.
 }
 
 // Function: FillArrayWithRandomNumbers
@@ -115,7 +110,7 @@ int RandomNumber(int From, int To)
 void FillArrayWithRandomNumbers(int arr[100], int &arrLength)
 {
     cout << "\nEnter number of elements:\n";
-    cin >> arrLength;  // Read the desired number of elements.
+    cin >> arrLength; // Read the desired number of elements.
 
     // Loop through each index from 0 to arrLength - 1.
     // Fill each array element with a random number between 1 and 100.
@@ -133,7 +128,7 @@ void PrintArray(int arr[100], int arrLength)
     // Loop through each element in the array and output it with a space.
     for (int i = 0; i < arrLength; i++)
         cout << arr[i] << " ";
-    cout << "\n";  // Print a newline after printing all elements.
+    cout << "\n"; // Print a newline after printing all elements.
 }
 
 // Function: AddArrayElement
@@ -145,8 +140,8 @@ void PrintArray(int arr[100], int arrLength)
 // Behavior: Increments arrLength by 1 and places the new element at the end of the array.
 void AddArrayElement(int Number, int arr[100], int &arrLength)
 {
-    arrLength++;                   // Increment the array length to account for the new element.
-    arr[arrLength - 1] = Number;     // Store the new element at the new last index.
+    arrLength++;                 // Increment the array length to account for the new element.
+    arr[arrLength - 1] = Number; // Store the new element at the new last index.
 }
 
 // Function: CopyArrayUsingAddArrayElement
@@ -166,19 +161,20 @@ void CopyArrayUsingAddArrayElement(int arrSource[100], int arrDestination[100], 
 }
 
 // Main function: Program entry point.
-int main() {
+int main()
+{
     // Seed the random number generator with the current time.
     // This ensures that different sequences of random numbers are generated each time the program runs.
     srand((unsigned)time(NULL));
 
-    int arr[100];         // Declare the source array with capacity for 100 integers.
-    int arrLength = 0;      // Variable to store the number of elements in the source array.
-    
+    int arr[100];      // Declare the source array with capacity for 100 integers.
+    int arrLength = 0; // Variable to store the number of elements in the source array.
+
     // Fill the source array with random numbers.
     FillArrayWithRandomNumbers(arr, arrLength);
 
-    int arr2[100];        // Declare the destination array for the copied elements.
-    int arr2Length = 0;     // Initialize the destination array length to 0.
+    int arr2[100];      // Declare the destination array for the copied elements.
+    int arr2Length = 0; // Initialize the destination array length to 0.
 
     // Copy elements from the source array into the destination array using AddArrayElement.
     CopyArrayUsingAddArrayElement(arr, arr2, arrLength, arr2Length);
@@ -191,5 +187,5 @@ int main() {
     cout << "\nArray 2 elements after copy:\n";
     PrintArray(arr2, arr2Length);
 
-    return 0;  // Return 0 to indicate successful program execution.
+    return 0; // Return 0 to indicate successful program execution.
 }

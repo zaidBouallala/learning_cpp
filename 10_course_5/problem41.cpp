@@ -1,19 +1,16 @@
 // #include <iostream>   // Include iostream for input/output operations.
 // using namespace std;  // Use the standard namespace to simplify standard function calls.
 
-
-
 // void FillArray(int arr[100], int &arrLength)
 // {
 //     arrLength = 6;
-//    arr[0] = 10; 
+//    arr[0] = 10;
 //    arr[1] = 20;
 //    arr[2] = 30;
 //    arr[3] = 30;
 //    arr[4] = 20;
 //    arr[5] = 10;
 // }
-
 
 // void PrintArray(int arr[100], int arrLength)
 // {
@@ -27,7 +24,7 @@
 //          copyArr[i] = arr[arrLength -1 -i];
 
 //     }
-       
+
 // }
 
 // bool isArrayPlindrome(int arr[100], int arrLength , int arr2[100])
@@ -43,8 +40,6 @@
 //     else cout << "\nArray is not Plindrome\n";
 // }
 
-
-
 // // Main function: Program entry point.
 // int main() {
 //     // Seed the random number generator with the current time.
@@ -54,11 +49,9 @@
 //     int arrLength;      // Variable to store the number of elements in the source array.
 //     FillArray(arr, arrLength);  // Fill the source array with random numbers.
 //     // Fill the source array with random numbers.
-   
 
 //     int arr2[100];        // Declare the destination array for the copied elements.
 //     copyArrayReverse(arr, arrLength, arr2);  // Copy the elements from the source array to the destination array in reverse order.
-
 
 //     // Print the source array elements.
 //     cout << "\nArray 1 elements:\n";
@@ -73,10 +66,8 @@
 //     return 0;  // Return 0 to indicate successful program execution.
 // }
 
-
-
-#include <iostream>   // Include iostream for input/output operations.
-using namespace std;  // Use the standard namespace to simplify standard library function calls.
+#include <iostream>  // Include iostream for input/output operations.
+using namespace std; // Use the standard namespace to simplify standard library function calls.
 
 // Function: FillArray
 // Purpose: Initializes an array with a fixed set of values.
@@ -85,8 +76,8 @@ using namespace std;  // Use the standard namespace to simplify standard library
 //   - arrLength: A reference variable that will hold the number of elements filled in the array.
 void FillArray(int arr[100], int &arrLength)
 {
-    arrLength = 6;  // Set the number of elements in the array to 6.
-    
+    arrLength = 6; // Set the number of elements in the array to 6.
+
     // Manually assign values to each element in the array.
     arr[0] = 10;
     arr[1] = 20;
@@ -106,7 +97,7 @@ void PrintArray(int arr[100], int arrLength)
     // Loop through each element in the array and output it followed by a space.
     for (int i = 0; i < arrLength; i++)
         cout << arr[i] << " ";
-    cout << "\n";  // Print a newline after printing all elements.
+    cout << "\n"; // Print a newline after printing all elements.
 }
 
 // Function: IsPalindromeArray
@@ -125,10 +116,10 @@ bool IsPalindromeArray(int arr[100], int Length)
         // Compare the element at position i with its corresponding element from the end.
         if (arr[i] != arr[Length - i - 1])
         {
-            return false;  // If any pair doesn't match, the array is not a palindrome.
+            return false; // If any pair doesn't match, the array is not a palindrome.
         }
     }
-    
+
     // If all corresponding pairs match, the array is a palindrome.
     return true;
 }
@@ -136,21 +127,21 @@ bool IsPalindromeArray(int arr[100], int Length)
 // Main function: Entry point of the program.
 int main()
 {
-    int arr[100];  // Declare an array with capacity for 100 integers.
+    int arr[100];   // Declare an array with capacity for 100 integers.
     int Length = 0; // Initialize the length of the array.
-    
+
     // Fill the array with predefined values.
     FillArray(arr, Length);
-    
+
     // Print the array elements.
     cout << "\nArray Elements:\n";
     PrintArray(arr, Length);
-    
+
     // Check if the array is a palindrome and display the result.
     if (IsPalindromeArray(arr, Length))
         cout << "\nYes array is Palindrome\n";
     else
         cout << "\nNO array is NOT Palindrome\n";
-    
-    return 0;  // Return 0 to indicate successful program execution. 
-} 
+
+    return 0; // Return 0 to indicate successful program execution.
+}

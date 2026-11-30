@@ -1,7 +1,7 @@
-#include <iostream>   // Include iostream for input/output operations.
-#include <string>     // Include string for potential future use.
+#include <iostream> // Include iostream for input/output operations.
+#include <string>   // Include string for potential future use.
 
-using namespace std;  // Use the standard namespace to avoid prefixing std:: to standard functions.
+using namespace std; // Use the standard namespace to avoid prefixing std:: to standard functions.
 
 // Struct: stPiggyBankContent
 // Purpose: Represents the different types of coins and dollar bills in the piggy bank.
@@ -15,7 +15,7 @@ struct stPiggyBankContent
 // Returns: A struct containing the number of each type of coin/bill.
 stPiggyBankContent ReadPiggyBankContent()
 {
-    stPiggyBankContent PiggyBankContent;  // Variable to store the piggy bank content.
+    stPiggyBankContent PiggyBankContent; // Variable to store the piggy bank content.
 
     // Prompt the user to enter the quantity of each type of coin and dollar bill.
     cout << "Please enter the total number of Pennies: " << endl;
@@ -29,7 +29,7 @@ stPiggyBankContent ReadPiggyBankContent()
     cout << "Please enter the total number of Dollar bills: " << endl;
     cin >> PiggyBankContent.Dollars;
 
-    return PiggyBankContent;  // Return the filled struct.
+    return PiggyBankContent; // Return the filled struct.
 }
 
 // Function: CalculateTotalPennies
@@ -40,13 +40,9 @@ stPiggyBankContent ReadPiggyBankContent()
 int CalculateTotalPennies(stPiggyBankContent PiggyBankContent)
 {
     // Compute total pennies by converting each coin type to its equivalent in pennies.
-    int TotalPennies = PiggyBankContent.Pennies * 1 
-                     + PiggyBankContent.Nickels * 5 
-                     + PiggyBankContent.Dimes * 10 
-                     + PiggyBankContent.Quarters * 25 
-                     + PiggyBankContent.Dollars * 100;
+    int TotalPennies = PiggyBankContent.Pennies * 1 + PiggyBankContent.Nickels * 5 + PiggyBankContent.Dimes * 10 + PiggyBankContent.Quarters * 25 + PiggyBankContent.Dollars * 100;
 
-    return TotalPennies;  // Return the total value in pennies.
+    return TotalPennies; // Return the total value in pennies.
 }
 
 // Main function: Program entry point.
@@ -56,10 +52,12 @@ int main()
     int TotalPennies = CalculateTotalPennies(ReadPiggyBankContent());
 
     // Display the total amount in pennies.
-    cout << endl << "Total Pennies = " << TotalPennies << endl;
+    cout << endl
+         << "Total Pennies = " << TotalPennies << endl;
 
     // Display the total amount in dollars by converting pennies to dollars.
-    cout << endl << "Total Dollars = $" << (float)TotalPennies / 100 << endl;
+    cout << endl
+         << "Total Dollars = $" << (float)TotalPennies / 100 << endl;
 
-    return 0;  // Return 0 to indicate successful execution.
+    return 0; // Return 0 to indicate successful execution.
 }

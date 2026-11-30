@@ -1,9 +1,9 @@
-#include <iostream>   // Include iostream for input/output operations.
-#include <string>     // Include string for using std::string.
-#include <cstdlib>    // Include cstdlib for rand() and srand() functions.
-#include <ctime>      // Include ctime for time() to seed the random generator.
+#include <iostream> // Include iostream for input/output operations.
+#include <string>   // Include string for using std::string.
+#include <cstdlib>  // Include cstdlib for rand() and srand() functions.
+#include <ctime>    // Include ctime for time() to seed the random generator.
 
-using namespace std;  // Use the standard namespace to avoid using std:: prefix for standard library functions.
+using namespace std; // Use the standard namespace to avoid using std:: prefix for standard library functions.
 
 // Enumeration: enCharType
 // Purpose: Defines various character types for generating random characters.
@@ -12,7 +12,13 @@ using namespace std;  // Use the standard namespace to avoid using std:: prefix 
 //   - CapitalLetter: Uppercase letters.
 //   - SpecialCharacter: Special characters.
 //   - Digit: Numeric digits.
-enum enCharType { SamallLetter = 1, CapitalLetter = 2, SpecialCharacter = 3, Digit = 4 };
+enum enCharType
+{
+    SamallLetter = 1,
+    CapitalLetter = 2,
+    SpecialCharacter = 3,
+    Digit = 4
+};
 
 // Function: RandomNumber
 // Purpose: Generates a random integer within a specified range [From, To] (inclusive).
@@ -36,30 +42,30 @@ char GetRandomCharacter(enCharType CharType)
 {
     switch (CharType)
     {
-        case enCharType::SamallLetter:
-        {
-            // Generate a random lowercase letter (ASCII: 97 'a' to 122 'z').
-            return char(RandomNumber(97, 122));
-            break; // break is not necessary after return.
-        }
-        case enCharType::CapitalLetter:
-        {
-            // Generate a random uppercase letter (ASCII: 65 'A' to 90 'Z').
-            return char(RandomNumber(65, 90));
-            break;
-        }
-        case enCharType::SpecialCharacter:
-        {
-            // Generate a random special character (ASCII: 33 '!' to 47 '/').
-            return char(RandomNumber(33, 47));
-            break;
-        }
-        case enCharType::Digit:
-        {
-            // Generate a random digit (ASCII: 48 '0' to 57 '9').
-            return char(RandomNumber(48, 57));
-            break;
-        }
+    case enCharType::SamallLetter:
+    {
+        // Generate a random lowercase letter (ASCII: 97 'a' to 122 'z').
+        return char(RandomNumber(97, 122));
+        break; // break is not necessary after return.
+    }
+    case enCharType::CapitalLetter:
+    {
+        // Generate a random uppercase letter (ASCII: 65 'A' to 90 'Z').
+        return char(RandomNumber(65, 90));
+        break;
+    }
+    case enCharType::SpecialCharacter:
+    {
+        // Generate a random special character (ASCII: 33 '!' to 47 '/').
+        return char(RandomNumber(33, 47));
+        break;
+    }
+    case enCharType::Digit:
+    {
+        // Generate a random digit (ASCII: 48 '0' to 57 '9').
+        return char(RandomNumber(48, 57));
+        break;
+    }
     }
     // If no valid type is provided, return a null character.
     return '\0';
@@ -72,12 +78,12 @@ char GetRandomCharacter(enCharType CharType)
 // Returns: A positive integer entered by the user.
 int ReadPositiveNumber(string Message)
 {
-    int Number = 0;  // Variable to store the user's input.
+    int Number = 0; // Variable to store the user's input.
     do
     {
         cout << Message << endl; // Display the prompt message.
         cin >> Number;           // Read the number from the user.
-    } while (Number <= 0);       // Continue prompting until a positive number is entered.
+    } while (Number <= 0); // Continue prompting until a positive number is entered.
     return Number;
 }
 
@@ -89,7 +95,7 @@ int ReadPositiveNumber(string Message)
 // Returns: A string containing the generated word.
 string GenerateWord(enCharType CharType, short Length)
 {
-    string Word;  // Initialize an empty string to build the word.
+    string Word; // Initialize an empty string to build the word.
 
     // Loop for the number of characters specified by Length.
     for (int i = 1; i <= Length; i++)
@@ -105,11 +111,12 @@ string GenerateWord(enCharType CharType, short Length)
 // Returns: A string representing the generated key.
 string GenerateKey()
 {
-    string Key = "";  // Initialize an empty key string.
-    for(int i = 1 ; i <= 4 ; i++){
+    string Key = ""; // Initialize an empty key string.
+    for (int i = 1; i <= 4; i++)
+    {
         // Append a group of 4 random uppercase letters to the key.
         Key = Key + GenerateWord(enCharType::CapitalLetter, 4);
-        if(i != 4) // Add a hyphen after each group except the last one.
+        if (i != 4) // Add a hyphen after each group except the last one.
             Key = Key + "-";
     }
 
@@ -118,35 +125,29 @@ string GenerateKey()
     // Key = Key + GenerateWord(enCharType::CapitalLetter, 4) + "-";
     // Key = Key + GenerateWord(enCharType::CapitalLetter, 4) + "-";
     // Key = Key + GenerateWord(enCharType::CapitalLetter, 4);
-    
+
     return Key;
 }
-
-
 
 void ReadArray(string arr[100], int arrLength)
 {
 
     for (int i = 0; i < arrLength; i++)
     {
-       
-        arr[i]= GenerateKey();                          
+
+        arr[i] = GenerateKey();
     }
     cout << endl;
 }
-
 
 void PrintArray(string arr[100], int arrLength)
 {
     // Loop through the array and print each element followed by a space.
     for (int i = 0; i < arrLength; i++)
-        cout <<"Key [" << i + 1 << "]: " << arr[i] << endl;
-    
-    cout << "\n";  // Print a newline after all elements are printed.
+        cout << "Key [" << i + 1 << "]: " << arr[i] << endl;
+
+    cout << "\n"; // Print a newline after all elements are printed.
 }
-
-
-
 
 // Main function: Program entry point.
 int main()
@@ -156,13 +157,10 @@ int main()
 
     string arr[100];
 
-    int arrLength = ReadPositiveNumber("Enter the number of elements in the array: ");  // Read the desired length of the array from the user.
-    
+    int arrLength = ReadPositiveNumber("Enter the number of elements in the array: "); // Read the desired length of the array from the user.
+
     ReadArray(arr, arrLength);
     PrintArray(arr, arrLength);
 
-
-
-
-    return 0;  // Return 0 to indicate successful program execution.
+    return 0; // Return 0 to indicate successful program execution.
 }

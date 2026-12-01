@@ -2,7 +2,6 @@
 #include <cmath>
 using namespace std;
 
-
 float readNumber(string prompt)
 {
     float number;
@@ -11,8 +10,9 @@ float readNumber(string prompt)
     return number;
 }
 
-float getFractionalPart(float number){
-    return number  - int(number);
+float getFractionalPart(float number)
+{
+    return number - int(number);
 }
 
 float myRound(float number)
@@ -20,8 +20,8 @@ float myRound(float number)
     int intPart = int(number);
     float fractionalPart = getFractionalPart(number);
 
-    if (abs(fractionalPart)  >= 0.5)
-        if(number > 0)
+    if (abs(fractionalPart) >= 0.5)
+        if (number > 0)
             return ++intPart;
         else
             return --intPart;

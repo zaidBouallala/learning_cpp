@@ -1,7 +1,7 @@
 
-#include <iostream>   // Include the iostream library for input/output operations.
+#include <iostream> // Include the iostream library for input/output operations.
 #include <cstdlib>
-using namespace std;  // Use the standard namespace to avoid prefixing std:: to common functions.
+using namespace std; // Use the standard namespace to avoid prefixing std:: to common functions.
 
 // Function: ReadPositiveNumber
 // Purpose: Prompts the user with a custom message to enter a positive number.
@@ -9,12 +9,10 @@ using namespace std;  // Use the standard namespace to avoid prefixing std:: to 
 // Parameter: Message - a string containing the prompt to display.
 // Returns: A positive integer entered by the user.
 
-
 bool checkNegative(int number)
 {
     return number < 0;
 }
-
 
 int RandomNumber(int From, int To)
 {
@@ -23,63 +21,61 @@ int RandomNumber(int From, int To)
     return randNum;
 }
 
-
 int ReadPositiveNumber(string Message)
 {
-    int Number = 0;  // Variable to store the user's input.
+    int Number = 0; // Variable to store the user's input.
     do
     {
         cout << Message << endl; // Display the prompt message.
         cin >> Number;           // Read the number entered by the user.
-    } while (Number <= 0);       // Continue prompting if the number is not positive.
-    
-    return Number;  // Return the validated positive number.
+    } while (Number <= 0); // Continue prompting if the number is not positive.
+
+    return Number; // Return the validated positive number.
 }
 
 void ReadArray(int arr[100], int &arrLength)
 {
     cout << "\nEnter number of elements:\n";
-    cin >> arrLength;  // Read the total number of elements the user wishes to input.
-    
+    cin >> arrLength; // Read the total number of elements the user wishes to input.
+
     for (int i = 0; i < arrLength; i++)
     {
-       
-        arr[i]= RandomNumber(-100,100);                          
+
+        arr[i] = RandomNumber(-100, 100);
     }
     cout << endl;
 }
-
 
 void PrintArray(int arr[100], int arrLength)
 {
     // Loop through the array and print each element followed by a space.
     for (int i = 0; i < arrLength; i++)
         cout << arr[i] << " ";
-    
-    cout << "\n";  // Print a newline after all elements are printed.
+
+    cout << "\n"; // Print a newline after all elements are printed.
 }
 
-int countNegative(int arr[], int arrLength){
-    int count  = 0;
-    for(int i = 0 ; i< arrLength ; i++)
-       if(checkNegative(arr[i])) count++;
-    
+int countNegative(int arr[], int arrLength)
+{
+    int count = 0;
+    for (int i = 0; i < arrLength; i++)
+        if (checkNegative(arr[i]))
+            count++;
+
     return count;
-} 
+}
 
-
-
-int main() {
+int main()
+{
     srand((unsigned)time(NULL));
-    int arr[100];      // Declare an array to hold up to 100 integers.
-    int arrLength;     // Variable to store the number of elements in the array.
+    int arr[100];  // Declare an array to hold up to 100 integers.
+    int arrLength; // Variable to store the number of elements in the array.
 
     ReadArray(arr, arrLength);
 
     cout << "\nOriginal array: ";
     PrintArray(arr, arrLength);
 
-    cout << "\nCount of negative elements: " << countNegative(arr, arrLength) << endl; 
-    return 0; 
-
-}    
+    cout << "\nCount of negative elements: " << countNegative(arr, arrLength) << endl;
+    return 0;
+}

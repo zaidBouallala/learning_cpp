@@ -2,7 +2,6 @@
 #include <cmath>
 using namespace std;
 
-
 int readNumber(string prompt)
 {
     int number;
@@ -13,7 +12,8 @@ int readNumber(string prompt)
 
 int myAbs(int number)
 {
-    if(number < 0)return -number;
+    if (number < 0)
+        return -number;
     return number;
 }
 

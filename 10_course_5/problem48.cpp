@@ -2,7 +2,6 @@
 #include <cmath>
 using namespace std;
 
-
 float readNumber(string prompt)
 {
     float number;
@@ -11,14 +10,13 @@ float readNumber(string prompt)
     return number;
 }
 
-
 float myFloor(float number)
 {
     int intPart = int(number);
-        if(number > 0)
-            return intPart;
-        else
-            return --intPart;
+    if (number > 0)
+        return intPart;
+    else
+        return --intPart;
 }
 int main()
 {

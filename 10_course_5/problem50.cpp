@@ -2,15 +2,14 @@
 #include <cmath>
 using namespace std;
 
-
 float readNumber(string prompt)
 {
     float number;
     cout << prompt;
     cin >> number;
     return number;
+    
 }
-
 
 float mySqrt(float number)
 {

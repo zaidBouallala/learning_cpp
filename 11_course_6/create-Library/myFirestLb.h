@@ -4,7 +4,7 @@ namespace MYLib
 {
     void Test()
     {
-        std::cout<<"Hello World\n";
+        std::cout << "Hello World\n";
     }
 
     int sum(int num1, int num2)
@@ -12,5 +12,4 @@ namespace MYLib
         return num1 + num2;
     }
 
-    
 }

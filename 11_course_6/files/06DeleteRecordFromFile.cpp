@@ -3,8 +3,7 @@
 #include <string>
 #include <vector>
 using namespace std;
-void LoadDataFromFileToVector(string FileName, vector<string> &
-                                                   vFileContent)
+void LoadDataFromFileToVector(string FileName, vector<string>  vFileContent)
 {
     fstream MyFile;
     MyFile.open(FileName, ios::in); // read Mode

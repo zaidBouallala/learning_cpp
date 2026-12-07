@@ -6,7 +6,7 @@
 using namespace std;
 int main()
 {
- MYLib::Print();
+    MYLib::Print();
 
     int number = myReadLib::ReadPositiveNumber("Please enter a positive number: ");
     cout << "You entered: " << number << endl;
@@ -20,6 +20,4 @@ int main()
     cout << "Square root of 25 is: " << MyMathLib::mySqrt(25) << endl;
 
     return 0;
-
-
 }

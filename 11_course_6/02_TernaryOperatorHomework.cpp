@@ -2,20 +2,21 @@
 
 using namespace std;
 
- void positiveOrNegative(int num)
-    {
+void positiveOrNegative(int num)
+{
 
-        string result;
-        result = (num >= 0) ? "Positive" : "Negative";
-        cout << "The number " << num << " is: " << result << endl;
-    }
-    void positiveOrNegativeOrZero(int num)
-    {
+    string result;
+    result = (num >= 0) ? "Positive" : "Negative";
+    cout << "The number " << num << " is: " << result << endl;
+}
+void positiveOrNegativeOrZero(int num)
+{
 
-        string result;
-        result = (num == 0) ? "Zero" : (num > 0) ? "Positive" : "Negative";
-        cout << "The number " << num << " is: " << result << endl;
-    }
+    string result;
+    result = (num == 0) ? "Zero" : (num > 0) ? "Positive"
+                                             : "Negative";
+    cout << "The number " << num << " is: " << result << endl;
+}
 
 int main()
 {

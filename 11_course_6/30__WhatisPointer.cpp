@@ -2,37 +2,29 @@
 using namespace std;
 int main()
 {
-int a = 10;
-int b = 20 ;
-int * pB = &b;
+    int a = 10;
+    int b = 20;
+    int *pB = &b;
 
-int *ppB =  pB;
+    int *ppB = pB;
 
+    cout << "a value = " << b << endl;
+    cout << "a value = " << *pB << endl;
+    cout << "a value = " << ppB << endl;
+    cout << "a value = " << *ppB << endl;
 
+    cout << "a value = " << a << endl;
+    cout << "a value = " << a << endl;
 
-cout <<"a value = " << b << endl;
-cout <<"a value = " << *pB << endl;
-cout <<"a value = " << ppB << endl;
-cout <<"a value = " << *ppB << endl;
-
-
-
-cout <<"a value = " << a << endl;
-cout <<"a value = " << a << endl;
-
-
-
-cout <<"a value = " << a << endl;
-cout << "a address = "<< & a << endl;
-int * p;
-p = &a;
-cout << "Pointer Value = " << p << endl;
-cout << "Pointer Address = " << &p << endl;
-cout << "Pointer Address = " << *p << endl;
-return 0;
+    cout << "a value = " << a << endl;
+    cout << "a address = " << &a << endl;
+    int *p;
+    p = &a;
+    cout << "Pointer Value = " << p << endl;
+    cout << "Pointer Address = " << &p << endl;
+    cout << "Pointer Address = " << *p << endl;
+    return 0;
 }
-
-
 
 /*
 

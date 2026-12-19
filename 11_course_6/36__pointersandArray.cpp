@@ -17,11 +17,10 @@ int main()
     cout << *(ptr + 2) << endl;
     cout << *(ptr + 3) << endl;
 
-    cout << "Address of arr[0] = " << &arr[0] <<"  OR  " << ptr << endl;
-    cout << "Address of arr[1] = " << &arr[1]  <<"  OR  " << ptr + 1 << endl;
+    cout << "Address of arr[0] = " << &arr[0] << "  OR  " << ptr << endl;
+    cout << "Address of arr[1] = " << &arr[1] << "  OR  " << ptr + 1 << endl;
     cout << "Address of arr[2] = " << &arr[2] << "  OR  " << ptr + 2 << endl;
     cout << "Address of arr[3] = " << &arr[3] << "  OR  " << ptr + 3 << endl;
-
 
     for (int i = 0; i < 4; i++)
     {

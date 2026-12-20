@@ -8,8 +8,8 @@ int main()
     cout << "Enter the number of students : " << endl;
     cin >> num;
 
-    float * ptr;
-    // dynamically allocate memory 
+    float *ptr;
+    // dynamically allocate memory
     ptr = new float[num];
 
     cout << "Enter the marks of students : " << endl;
@@ -27,7 +27,6 @@ int main()
 
     // deallocate the memory
     delete[] ptr;
-
 
     return 0;
 }

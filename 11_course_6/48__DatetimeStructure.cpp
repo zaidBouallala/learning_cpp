@@ -29,4 +29,3 @@ int main()
     cout << "Year Day (Days since Jan 1st): " << now->tm_yday << endl;
     cout << "hours of daylight savings:" << now->tm_isdst << endl;
 }
-

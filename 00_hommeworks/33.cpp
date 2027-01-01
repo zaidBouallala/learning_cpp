@@ -1,8 +1,23 @@
 #include <iostream>
 using namespace std;
-enum enMonth {January=1, February, March, April, May, June, July, August, September, October, November, December};
+enum enMonth
+{
+    January = 1,
+    February,
+    March,
+    April,
+    May,
+    June,
+    July,
+    August,
+    September,
+    October,
+    November,
+    December
+};
 
-void showMonthsMenu(){
+void showMonthsMenu()
+{
     cout << "**************************************" << endl;
     cout << "Months of the Year" << endl;
     cout << "**************************************" << endl;
@@ -21,7 +36,8 @@ void showMonthsMenu(){
     cout << "**************************************" << endl;
 }
 
-enMonth ReadMonth(){
+enMonth ReadMonth()
+{
     enMonth Month;
     Month = enMonth::January;
     int m;
@@ -36,4 +52,3 @@ int main()
     cout << "The month is: " << ReadMonth() << endl;
     return 0;
 }
-   
